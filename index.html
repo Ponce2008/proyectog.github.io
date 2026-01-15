@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Inicio - Técnicas Ofimáticas</title>
+
+<style>
+  .bienvenida {
+    text-align: center;
+    background-color: #f2f2f2;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.bienvenida input {
+    padding: 5px;
+    margin-top: 5px;
+}
+
+.bienvenida button {
+    padding: 5px 10px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+#mensaje {
+    margin-top: 10px;
+    font-weight: bold;
+    color: green;
+}
+.imagenes {
+    display: flex;
+    justify-content: center; /* centra las imágenes */
+    gap: 40px; /* espacio entre imágenes */
+    margin: 20px 0;
+}
+
+.imagenes img {
+    width: 300px;
+    height: auto;
+}
+img{
+    max-width: 100%;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fdf6f9;
+    color: #333;
+}
+header{
+    background-color: #b39ddb;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+nav{
+    background-color: #80deea;
+    padding: 15px;
+    text-align: center;
+}
+nav a{
+    margin: 12px;
+    color: #004d40;
+    text-decoration: none;
+    font-weight: bold;
+}
+section{
+    background-color: white;
+    margin: 30px;
+    padding: 45px;
+    border-radius: 15px;
+}
+h2{
+    color: #9575cd;
+}
+h3{
+    color: #4db6ac;
+}
+footer{
+    background-color: #b39ddb;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+  <div class="bienvenida" id="bienvenida">
+    <label for="nombre">Escriba su nombre:</label><br>
+    <input type="text" id="nombre" placeholder="Tu nombre">
+    <button onclick="saludar()">Aceptar</button>
+
+    <p id="mensaje"></p>
+</div>
+
+<header>
+<h1>Sitio Web para Fomentar Técnicas del Uso de Aplicaciones Ofimáticas</h1>
+<p>Microsoft Word · Microsoft Excel · Microsoft PowerPoint</p>
+</header>
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="objetivo.html">Objetivo</a>
+<a href="word.html">Word</a>
+<a href="excel.html">Excel</a>
+<a href="powerpoint.html">PowerPoint</a>
+<a href="contacto.html">Contacto</a>
+<a href="juego.html">Juego Educativo</a>
+</nav>
+
+<section>
+
+<h2>Introducción</h2>
+
+<p>
+En la actualidad, el uso de las tecnologías digitales se ha convertido en una parte esencial de la vida cotidiana,
+especialmente en el ámbito educativo y profesional. Las aplicaciones ofimáticas permiten realizar tareas de manera
+más eficiente, organizada y profesional. Este sitio web ha sido creado con el propósito de fomentar el aprendizaje
+y el uso correcto de las herramientas ofimáticas más importantes: Microsoft Word, Microsoft Excel y Microsoft
+PowerPoint.
+</p>
+
+<p>
+La ofimática es el conjunto de técnicas, aplicaciones y herramientas informáticas que se utilizan para facilitar
+las actividades de oficina y estudio. Gracias a estas herramientas, los usuarios pueden redactar documentos,
+organizar información, realizar cálculos, analizar datos y crear presentaciones visuales de manera clara y
+estructurada.
+</p>
+
+<h3>Importancia del uso correcto de la ofimática</h3>
+<div class="imagenes">
+    <img src="word.png" alt="Word">
+    <img src="word2.png" alt="Excel" >
+    <img src="word3.png" alt="PowerPoint">
+</div>
+<p>
+El uso adecuado de las aplicaciones ofimáticas es fundamental para mejorar el rendimiento académico y laboral.
+Un documento bien redactado, una hoja de cálculo organizada o una presentación clara pueden marcar la diferencia
+en la evaluación de un trabajo o en la comunicación de una idea.
+</p>
+
+<p>
+Aprender a utilizar correctamente estas herramientas no solo facilita el cumplimiento de tareas, sino que también
+desarrolla habilidades digitales esenciales que serán útiles a lo largo de toda la vida. La ofimática fomenta la
+organización, la precisión, la responsabilidad y el uso eficiente del tiempo.
+</p>
+
+<ul>
+<li>Facilita la elaboración de trabajos académicos</li>
+<li>Mejora la presentación de la información</li>
+<li>Aumenta la productividad</li>
+<li>Reduce errores en documentos y cálculos</li>
+<li>Desarrolla competencias digitales</li>
+</ul>
+
+<h3>Finalidad del sitio web</h3>
+
+<p>
+Este sitio web educativo ha sido desarrollado utilizando lenguajes básicos de programación web como HTML, CSS y
+JavaScript. Su finalidad es servir como una guía introductoria para estudiantes que desean aprender técnicas
+básicas de ofimática y mejorar el uso de las aplicaciones digitales.
+</p>
+
+<p>
+A través de las diferentes páginas del sitio, el usuario podrá conocer qué es la ofimática, cuáles son sus
+principales aplicaciones, cómo utilizarlas correctamente y qué recomendaciones se deben seguir para obtener
+mejores resultados en el estudio y el trabajo.
+</p>
+
+<ul>
+<li>Brindar información clara y organizada</li>
+<li>Fomentar el aprendizaje autónomo</li>
+<li>Promover el uso responsable de la tecnología</li>
+<li>Apoyar el proceso educativo</li>
+</ul>
+
+<h3>Aplicaciones abordadas</h3>
+
+<p>
+En este sitio web se trabajará con tres aplicaciones ofimáticas fundamentales que forman parte del paquete de
+Microsoft Office. Cada una cumple una función específica y es ampliamente utilizada en diferentes contextos.
+</p>
+
+<ul>
+<li><b>Microsoft Word:</b> procesador de texto utilizado para crear documentos escritos.</li>
+<li><b>Microsoft Excel:</b> hoja de cálculo que permite organizar datos y realizar cálculos.</li>
+<li><b>Microsoft PowerPoint:</b> herramienta para crear presentaciones visuales.</li>
+</ul>
+
+<p>
+Cada aplicación será explicada de manera detallada en su propia página, incluyendo funciones principales,
+características, ventajas y recomendaciones para un uso adecuado.
+</p>
+
+<h3>Beneficios del aprendizaje de ofimática</h3>
+
+<p>
+El aprendizaje de la ofimática aporta numerosos beneficios a los estudiantes, ya que les permite desenvolverse
+con mayor seguridad en el uso de herramientas digitales. Además, fortalece habilidades como la organización,
+la creatividad y el pensamiento lógico.
+</p>
+
+<ul>
+<li>Mayor autonomía en trabajos escolares</li>
+<li>Mejor organización de la información</li>
+<li>Preparación para el ámbito laboral</li>
+<li>Uso eficiente del tiempo</li>
+<li>Mejora en la calidad de los trabajos</li>
+</ul>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/rLe5-sqVzaw?si=-ODbbH5NPggDCvHR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+En conclusión, este sitio web representa una herramienta de apoyo para el aprendizaje de técnicas ofimáticas,
+ofreciendo información detallada y estructurada que permitirá a los estudiantes mejorar su desempeño académico
+y desarrollar competencias digitales fundamentales.
+</p>
+
+</section>
+
+<footer>
+<p>© 2026 Proyecto Educativo de Técnicas Ofimáticas</p>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
